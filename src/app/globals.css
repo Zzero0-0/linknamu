@@ -1,5 +1,29 @@
+/* Pretendard: 한글·영문 모두 둥글고 깔끔한 산세리프 (사용하는 글자만 내려받는 dynamic subset) */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
 body {
-  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  background-color: #fdf8f1;
+}
+
+/* 크림 → 연한 살구색 그라데이션 + 은은한 빛 번짐.
+   iOS에서 background-attachment: fixed가 깨지므로 고정된 가상 요소로 깝니다. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(40rem 30rem at 15% 10%, rgba(255, 255, 255, 0.85), transparent 60%),
+    radial-gradient(32rem 28rem at 90% 35%, rgba(255, 196, 160, 0.45), transparent 65%),
+    radial-gradient(36rem 30rem at 20% 95%, rgba(255, 214, 186, 0.55), transparent 65%),
+    linear-gradient(165deg, #fdf8f1 0%, #fcefe3 45%, #fbe0cc 100%);
 }

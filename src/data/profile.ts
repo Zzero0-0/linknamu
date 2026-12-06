@@ -14,9 +14,9 @@ export type Profile = {
 
 // TODO: 보여 주기용 더미 값입니다. 실제 내용으로 바꿔 주세요.
 export const profile: Profile = {
-  name: "테스트",
-  bio: "세계 최강 바이브코더",
-  imageUrl: "/profile-placeholder.svg",
+  name: "토르",
+  bio: "토르의 망치|재밌게 살자",
+  imageUrl: "/profile.jpeg",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },

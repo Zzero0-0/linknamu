@@ -28,7 +28,7 @@ export default function LinkCard({ id, title, url }: LinkCardProps) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => recordClick(id)}
-      className="block w-full rounded-xl border-2 border-gray-900 bg-white px-5 py-4 text-center font-semibold shadow-[3px_3px_0_0_#111827] transition hover:-translate-y-0.5 hover:bg-emerald-100 active:translate-y-0 active:shadow-none"
+      className="block w-full rounded-2xl border border-white/70 bg-white/45 px-6 py-[18px] text-center text-[15px] font-semibold text-stone-800 shadow-[0_8px_24px_-12px_rgba(166,98,58,0.25)] backdrop-blur-md transition duration-300 ease-out hover:-translate-y-px hover:bg-white/60 hover:shadow-[0_12px_28px_-12px_rgba(166,98,58,0.32)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300 active:translate-y-0"
     >
       {title}
     </a>
